@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>採用情報 - K病院 公式ホームページ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .job-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .voice-section {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .voice-item {
+            flex: 1;
+            min-width: 300px;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .voice-item::before {
+            content: "“";
+            font-size: 4rem;
+            color: var(--primary-green-light);
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            z-index: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="index.html">K病院</a></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">トップ</a></li>
+                    <li><a href="about.html">病院紹介</a></li>
+                    <li><a href="departments.html">診療科</a></li>
+                    <li><a href="recruit.html" style="color: var(--primary-green);">採用情報</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="padding: 10px 20px;">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding"
+            style="background: var(--primary-green-light); padding: 80px 0; text-align: center;">
+            <div class="container">
+                <h1>私たちと一緒に、<br>地域の未来を支えませんか？</h1>
+                <p style="margin-top: 20px;">K病院では、共に成長し、患者様に最善を尽くせる仲間を募集しています。</p>
+            </div>
+        </section>
+
+        <!-- Job Openings -->
+        <section class="section-padding">
+            <div class="container">
+                <h2 class="text-center">募集要項</h2>
+                <div style="margin-top: 40px;">
+                    <div class="job-card">
+                        <span
+                            style="background: var(--accent-orange); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">急募</span>
+                        <h3 style="margin-top: 10px;">看護師（正職員）</h3>
+                        <p style="margin: 15px 0;">病棟における看護業務全般。チーム医療の一員として、患者様のケアを共に行いましょう。</p>
+                        <a href="contact.html" class="btn btn-primary">詳細を見る・応募する</a>
+                    </div>
+                    <div class="job-card">
+                        <h3>理学療法士</h3>
+                        <p style="margin: 15px 0;">リハビリテーション部での業務。回復期から生活期まで幅広いリハビリを支えます。</p>
+                        <a href="contact.html" class="btn btn-primary">詳細を見る・応募する</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workplace -->
+        <section class="section-padding" style="background: var(--secondary-ivory);">
+            <div class="container">
+                <h2 class="text-center">先輩の声</h2>
+                <div class="voice-section">
+                    <div class="voice-item">
+                        <p style="position: relative; z-index: 1;">「多職種の距離が近く、すぐに相談できる環境です。患者様の変化をチーム全員で喜べるのがやりがいです。」
+                        </p>
+                        <p style="margin-top: 20px; font-weight: bold; text-align: right;">— 看護師（入職3年目）</p>
+                    </div>
+                    <div class="voice-item">
+                        <p style="position: relative; z-index: 1;">
+                            「研修制度が充実しており、ブランクがあっても安心して始められました。子育て中のスタッフも多く、助け合っています。」</p>
+                        <p style="margin-top: 20px; font-weight: bold; text-align: right;">— 薬剤師（入職5年目）</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            &copy; 2026 K-Hospital. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+
+</html>

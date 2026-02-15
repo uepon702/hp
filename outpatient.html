@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>外来受診案内 - K病院 公式ホームページ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .flow-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+            border-left: 5px solid var(--primary-green);
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .schedule-table th,
+        .schedule-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: center;
+        }
+
+        .schedule-table th {
+            background: var(--primary-green-light);
+            color: var(--primary-green);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="index.html">K病院</a></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">トップ</a></li>
+                    <li><a href="about.html">病院紹介</a></li>
+                    <li><a href="departments.html">診療科</a></li>
+                    <li><a href="outpatient.html" style="color: var(--primary-green);">受診案内</a></li>
+                    <li><a href="access.html">アクセス</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="padding: 10px 20px;">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="background: var(--primary-green-light); padding: 60px 0;">
+            <div class="container">
+                <h1 class="text-center">外来受診案内</h1>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <h2>受診の流れ</h2>
+                <div style="margin-top: 30px;">
+                    <div class="flow-card">
+                        <h3>1. 受付</h3>
+                        <p>初診の方は健康保険証をご持参の上、受付カウンターへお越しください。再診の方は診察券を再来受付機にお入れください。</p>
+                    </div>
+                    <div class="flow-card">
+                        <h3>2. 問診・診察</h3>
+                        <p>スタッフがお呼びいたしますので、中待合室でお待ちください。医師が症状を伺い、診察・検査を行います。</p>
+                    </div>
+                    <div class="flow-card">
+                        <h3>3. 会計・お薬</h3>
+                        <p>診察終了後、ロビーにてお待ちください。お名前をお呼びしましたら会計をお願いいたします。お薬がある場合は院外処方箋をお渡しします。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" style="background: var(--secondary-ivory);">
+            <div class="container">
+                <h2 class="text-center">外来担当医表</h2>
+                <p class="text-center" style="margin-bottom: 30px;">※急な休診や代診が発生する場合がございます。事前にお電話でご確認ください。</p>
+
+                <div style="overflow-x: auto;">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>診療科</th>
+                                <th>月</th>
+                                <th>火</th>
+                                <th>水</th>
+                                <th>木</th>
+                                <th>金</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th rowspan="2">内科</th>
+                                <td>田中 (午前)</td>
+                                <td>佐藤 (午前)</td>
+                                <td>田中 (午前)</td>
+                                <td>鈴木 (午前)</td>
+                                <td>佐藤 (午前)</td>
+                            </tr>
+                            <tr>
+                                <td>鈴木 (午後)</td>
+                                <td>田中 (午後)</td>
+                                <td>-</td>
+                                <td>佐藤 (午後)</td>
+                                <td>鈴木 (午後)</td>
+                            </tr>
+                            <tr>
+                                <th rowspan="2">外科</th>
+                                <td>高橋 (午前)</td>
+                                <td>伊藤 (午前)</td>
+                                <td>高橋 (午前)</td>
+                                <td>伊藤 (午前)</td>
+                                <td>高橋 (午前)</td>
+                            </tr>
+                            <tr>
+                                <td>-</td>
+                                <td>高橋 (午後)</td>
+                                <td>伊藤 (午後)</td>
+                                <td>-</td>
+                                <td>高橋 (午後)</td>
+                            </tr>
+                            <tr>
+                                <th>整形外科</th>
+                                <td>渡辺</td>
+                                <td>山本</td>
+                                <td>渡辺</td>
+                                <td>山本</td>
+                                <td>渡辺</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div
+                    style="margin-top: 40px; background: var(--accent-orange); color: white; padding: 30px; border-radius: 8px; text-align: center;">
+                    <h3>救急外来のご案内</h3>
+                    <p style="margin: 15px 0;">
+                        当院は<strong>24時間365日営業</strong>の救急指定病院です。<br>夜間・休日を問わず、急を要する症状の方はいつでもご相談ください。</p>
+                    <p style="font-size: 1.8rem; font-weight: bold;">TEL: 0XX-XXX-XXXX</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <div>
+                <h3>K病院</h3>
+                <p>〒XXX-XXXX 〇〇県〇〇市〇〇町1-2-3</p>
+                <p>TEL: 0XX-XXX-XXXX</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 K-Hospital. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+
+</html>

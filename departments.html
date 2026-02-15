@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>診療科・部門紹介 - K病院 公式ホームページ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .dept-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 40px;
+        }
+
+        .dept-card-header {
+            background: var(--primary-green);
+            color: #fff;
+            padding: 20px 30px;
+        }
+
+        .dept-card-body {
+            padding: 30px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .team-item {
+            background: var(--secondary-ivory);
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="index.html">K病院</a></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">トップ</a></li>
+                    <li><a href="about.html">病院紹介</a></li>
+                    <li><a href="departments.html" style="color: var(--primary-green);">診療科</a></li>
+                    <li><a href="outpatient.html">受診案内</a></li>
+                    <li><a href="access.html">アクセス</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="padding: 10px 20px;">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="background: var(--primary-green-light); padding: 60px 0;">
+            <div class="container">
+                <h1 class="text-center">診療科・部門紹介</h1>
+            </div>
+        </section>
+
+        <!-- Main Departments -->
+        <section class="section-padding">
+            <div class="container">
+                <h2 id="internal" class="dept-cat-title">重点診療科</h2>
+
+                <div class="dept-card" id="internal">
+                    <div class="dept-card-header">
+                        <h3>内科</h3>
+                    </div>
+                    <div class="dept-card-body">
+                        <p>風邪や生活習慣病（高血圧、糖尿病など）の診療から、消化器・循環器等の専門的な診断まで幅広く対応しています。「何となく体調が悪い」といったお悩みも、まずはお気軽にご相談ください。</p>
+                    </div>
+                </div>
+
+                <div class="dept-card" id="surgery">
+                    <div class="dept-card-header">
+                        <h3>外科</h3>
+                    </div>
+                    <div class="dept-card-body">
+                        <p>外傷の処置から、消化器疾患の外科的治療まで対応しています。低侵襲（体に優しい）治療を心がけ、術後の早期社会復帰をサポートします。</p>
+                    </div>
+                </div>
+
+                <div class="dept-card" id="ortho">
+                    <div class="dept-card-header">
+                        <h3>整形外科</h3>
+                    </div>
+                    <div class="dept-card-body">
+                        <p>骨折、関節痛、腰痛、スポーツ障害などを診療します。リハビリテーション科と密接に連携し、痛みを取り除くだけでなく「動ける体」への回復を目指します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Medical Care -->
+        <section class="section-padding" style="background: #fdfdfd;">
+            <div class="container">
+                <h2 class="text-center">チーム医療を支える部門</h2>
+                <div class="team-grid" style="margin-top: 40px;">
+                    <div class="team-item">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">👩‍⚕️</div>
+                        <h3>看護部</h3>
+                        <p>患者様に最も近い存在として、心のこもったケアを提供します。</p>
+                    </div>
+                    <div class="team-item">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">🏃‍♂️</div>
+                        <h3>リハビリテーション部</h3>
+                        <p>日常生活への復帰を目指し、専門スタッフがマンツーマンで支援します。</p>
+                    </div>
+                    <div class="team-item">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">💊</div>
+                        <h3>薬剤部</h3>
+                        <p>安全な薬物療法を提供するため、お薬の適切な管理と説明を行います。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            &copy; 2026 K-Hospital. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+
+</html>
